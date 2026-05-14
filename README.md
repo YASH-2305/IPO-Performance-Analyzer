@@ -17,7 +17,7 @@ The IPO Performance Analyzer is a machine learning-based project designed to ana
 
 * 📈 IPO performance prediction (listing gain/loss)
 * 📰 Financial news sentiment analysis
-* 📊 Data visualization and trend analysis
+* 📊 Data visualization and trend analysis               
 * 🤖 Multiple ML models for comparison
 * 📂 Structured data pipeline (data → preprocessing → modeling → output)
 
